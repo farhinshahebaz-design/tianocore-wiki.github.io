@@ -1,16 +1,6 @@
 # TianoCore EDK II Documentation
 
-This repository contains the documentation for TianoCore EDK II, structured as an mdBook.
-
-## Building the Documentation
-
-### Prerequisites
-
-Install mdBook:
-
-```bash
-cargo install mdbook
-```
+This repository contains the documentation for 
 
 Or download a pre-built binary from [mdBook releases](https://github.com/rust-lang/mdBook/releases).
 
